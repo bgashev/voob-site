@@ -969,6 +969,10 @@ html[lang=kk] .one-i .o-nt text:nth-child(8),html[lang=en] .one-i .o-nt text:nth
 @media(prefers-reduced-motion:reduce){.dm-r,.dm-sh,.dm-cp,.dm.open .dm-cp,.dm-lg em svg,.dm-bt svg{animation:none}.dm-p,.dm-bd,.dm-card,.dm-hd>*{transition:none}}
 </style>
 <script>try{if(/[?&]from=app\b/.test(location.search)){document.write('<style id="lu-g">html{background:#010206!important}body{visibility:hidden}</style>');setTimeout(function(){var g=document.getElementById("lu-g");if(g)g.remove()},4000)}}catch(e){}</script>
+<style>/* обе «в разработке» одной ширины */
+.cta-os{display:grid;justify-content:start;justify-items:stretch}
+@media(max-width:560px){.cta-os{justify-content:stretch;grid-template-columns:minmax(0,1fr)}}
+</style>
 </head>
 <body style="--ac:#8b5cf6"><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs></svg>
 <div class="prog" id="prog"></div>
@@ -1027,6 +1031,7 @@ html[lang=kk] .one-i .o-nt text:nth-child(8),html[lang=en] .one-i .o-nt text:nth
       <a class="btn mag" href="https://app.voob.kz/" target="_blank" rel="noopener">В браузере</a>
       <div class="cta-os">
       <span class="btn dis" role="link" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M3 5.6 10.4 4.6v6.8H3V5.6Zm8.4-1.1L21 3v8.4h-9.6V4.5ZM3 12.6h7.4v6.8L3 18.4v-5.8Zm8.4 0H21V21l-9.6-1.4v-7Z"/></svg><span>Для Windows</span><em>В разработке</em></span>
+      <span class="btn dis" role="link" aria-disabled="true" tabindex="-1"><svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.02-1.5-2.62-1.7-3.19-1.73-1.36-.14-2.65.8-3.34.8-.69 0-1.75-.78-2.88-.76-1.48.02-2.85.86-3.61 2.19-1.54 2.67-.39 6.63 1.1 8.8.74 1.06 1.61 2.25 2.75 2.2 1.11-.04 1.53-.71 2.87-.71 1.34 0 1.72.71 2.89.69 1.19-.02 1.95-1.08 2.68-2.15.84-1.23 1.19-2.42 1.21-2.48-.03-.01-2.32-.89-2.36-3.51ZM14.2 6.1c.61-.74 1.02-1.77.91-2.79-.88.04-1.94.59-2.57 1.32-.56.65-1.06 1.7-.93 2.7.98.08 1.98-.5 2.59-1.23Z"/></svg><span>Для macOS</span><em>В разработке</em></span>
       </div>
     </div>
     <p class="note rv d3">Бесплатно. PRO по желанию, за Telegram Stars.</p>
