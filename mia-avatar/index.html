@@ -390,7 +390,8 @@ function logoGlowThenPlate(g,P,w,h,cy){platePath(g,P,w,cy);const sc=w/489,X=lx=>
  if(S.acc==='tree')miniTree(g,P,C,Math.min(cy+h/2+200,900),190);
  const hs=S.hatSize/100;
  if(S.hat==='M')hat(g,P,X(50),Y(8),w*.24*hs,-14);
- if(S.hat==='i')hat(g,P,X(274),Y(20),w*.105*hs,16)}
+ if(S.hat==='i')hat(g,P,X(274),Y(20),w*.105*hs,16)
+ if(S.hat==='a')hat(g,P,X(381),Y(66),w*.16*hs,9)}
 
 /* ---------- анимация ---------- */
 const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
@@ -433,7 +434,7 @@ panes.logo.append(
  field('Подложка',chips('plate',[['none','Нет'],['disc','Диск'],['ring','Кольцо'],['ball','Ёлочный шар']],applyPlate)),
  range('Размер','logoSize',20,80,1,'%'),range('Сдвиг по вертикали','logoY',-300,300,5),range('Свечение','glow',0,100),
  field('Фасон шапочки',chips('hatStyle',[['classic','Классика'],['floppy','Загнутая'],['knit','Вязаная'],['elf','Эльф'],['line','Линия'],['holly','С падубом']])),
- field('Новогодняя шапочка',chips('hat',[['none','Нет'],['M','На «M»'],['i','На «i»']])),
+ field('Новогодняя шапочка',chips('hat',[['none','Нет'],['M','На «M»'],['i','На «i»'],['a','На «a»']])),
  field('Цвет шапочки',chips('hatCol',[['red','Красная'],['pal','Акцент палитры'],['gold','Золото']])),range('Размер шапочки','hatSize',40,220,5,'%'),
  field('Украшение',chips('acc',[['none','Нет'],['star','Звезда'],['flake','Снежинка'],['wreath','Венок'],['tree','Ёлочка'],['antlers','Рога оленя'],['halo','Нимб'],['bow','Бант'],['cane','Леденец-трость'],['baubles','Шарики'],['mistletoe','Омела']])));
 panes.fx.append(
