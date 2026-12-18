@@ -172,9 +172,9 @@ const FONTS=[
 {id:'mon',n:'Montserrat',f:'Montserrat',st:'normal',w:'800',ls:.1}
 ];
 const BASE={pal:0,bg:'forest',plate:'none',logoStyle:'solid',logoSize:58,logoY:-30,glow:45,
- snow:60,snowSize:50,bokeh:25,sparkle:35,garland:1,leak:0,frame:'none',vig:40,grain:22,
+ snow:60,snowSize:50,bokeh:25,sparkle:35,garland:1,leak:0,confetti:0,rays:0,edge:0,frame:'none',vig:40,grain:22,
  text:'none',custom:'Mia',font:'unb',tsize:84,ty:86,hat:'none',hatStyle:'classic',hatCol:'red',hatSize:100,acc:'none'};
-const DEF=Object.assign({},BASE,{pal:9,bg:'solid',logoY:0,glow:0,snow:0,bokeh:0,sparkle:0,garland:0,grain:0,vig:0,frame:'none'});
+const DEF=Object.assign({},BASE,{pal:9,bg:'solid',logoY:0,glow:0,snow:0,bokeh:0,sparkle:0,garland:0,confetti:0,rays:0,edge:0,grain:0,vig:0,frame:'none'});
 const PLATE_DEF={none:[58,-30],disc:[44,0],ring:[46,0],ball:[40,60]};
 const PRE=[
 ['Лесная классика',{pal:0,bg:'forest'},'linear-gradient(#06231b,#1d6b4c)'],
@@ -251,6 +251,9 @@ function bokehLayer(g,P,n,seed){const R=rng(seed),L=lights(P);g.save();g.globalC
 function leak(g){g.save();g.globalCompositeOperation='lighter';
  let r=g.createRadialGradient(0,320,0,0,320,720);r.addColorStop(0,'rgba(255,140,70,.5)');r.addColorStop(1,'rgba(255,140,70,0)');g.fillStyle=r;g.fillRect(0,0,W,W);
  r=g.createRadialGradient(W,980,0,W,980,620);r.addColorStop(0,'rgba(255,60,130,.38)');r.addColorStop(1,'rgba(255,60,130,0)');g.fillStyle=r;g.fillRect(0,0,W,W);g.restore()}
+function confetti(g,P){const Q=rng(11),L=[...lights(P),'#ffffff'];g.save();for(let i=0;i<90;i++){const x=Q()*W,y=Q()*W,w=10+Q()*16,h=5+Q()*8;g.save();g.translate(x,y);g.rotate(Q()*6.28);g.globalAlpha=.55+Q()*.4;g.fillStyle=L[i%L.length];if(i%5===0){g.beginPath();g.arc(0,0,w*.45,0,7);g.fill()}else g.fillRect(-w/2,-h/2,w,h);g.restore()}g.restore()}
+function rays(g,P){g.save();g.globalCompositeOperation='lighter';const n=9;for(let i=0;i<n;i++){const a=Math.PI/2+(i-(n-1)/2)*.2,w=.032;const gr=g.createRadialGradient(C,-80,0,C,-80,1500);gr.addColorStop(0,rgba(P.b,.26));gr.addColorStop(1,rgba(P.b,0));g.fillStyle=gr;g.beginPath();g.moveTo(C,-80);g.lineTo(C+Math.cos(a-w)*1700,-80+Math.sin(a-w)*1700);g.lineTo(C+Math.cos(a+w)*1700,-80+Math.sin(a+w)*1700);g.closePath();g.fill()}g.restore()}
+function edge(g,P){g.save();g.globalCompositeOperation='lighter';const r=g.createRadialGradient(C,C,330,C,C,780);r.addColorStop(0,rgba(P.a,0));r.addColorStop(1,rgba(P.a,.6));g.fillStyle=r;g.fillRect(0,0,W,W);g.restore()}
 function bulb(g,x,y,col,s){g.save();g.globalCompositeOperation='lighter';const gl=g.createRadialGradient(x,y,0,x,y,s*3.4);gl.addColorStop(0,rgba(col,.6));gl.addColorStop(1,rgba(col,0));g.fillStyle=gl;g.fillRect(x-s*3.4,y-s*3.4,s*6.8,s*6.8);g.restore();
  g.fillStyle=col;g.beginPath();g.ellipse(x,y,s*.7,s,0,0,7);g.fill();g.fillStyle='rgba(255,255,255,.75)';g.beginPath();g.ellipse(x-s*.22,y-s*.32,s*.17,s*.3,0,0,7);g.fill()}
 function garland(g,P){const L=lights(P),pt=t=>{const u=1-t;return[u*u*-20+2*u*t*C+t*t*1100,u*u*120+2*u*t*330+t*t*120]};
@@ -295,7 +298,10 @@ const noise=(()=>{const c=document.createElement('canvas');c.width=c.height=220;
 function buildBase(){const g=bg,P=PALS[S.pal];g.save();g.clearRect(0,0,W,W);
  BG[S.bg](g,P);
  if(S.bokeh>0)bokehLayer(g,P,Math.round(S.bokeh*.42),11);
+ if(S.rays)rays(g,P);
+ if(S.edge)edge(g,P);
  if(S.leak)leak(g);
+ if(S.confetti)confetti(g,P);
  if(S.garland)garland(g,P);
  const w=W*S.logoSize/100,h=w*300/489,cy=C+S.logoY;
  logoGlowThenPlate(g,P,w,h,cy);
@@ -445,7 +451,7 @@ panes.logo.append(
  field('Украшение',chips('acc',[['none','Нет'],['star','Звезда'],['flake','Снежинка'],['wreath','Венок'],['tree','Ёлочка'],['antlers','Рога оленя'],['halo','Нимб'],['bow','Бант'],['cane','Леденец-трость'],['baubles','Шарики'],['mistletoe','Омела']])));
 panes.fx.append(
  range('Снегопад','snow',0,100),range('Размер снежинок','snowSize',20,100),range('Боке (огоньки)','bokeh',0,100),range('Блёстки','sparkle',0,100),
- field('Гирлянда и блик',(()=>{const d=el('div','group');d.append(toggle('Гирлянда','garland'),toggle('Световой блик','leak'));return d})()),
+ field('Гирлянда, блик и декор',(()=>{const d=el('div','group');d.append(toggle('Гирлянда','garland'),toggle('Световой блик','leak'),toggle('Конфетти','confetti'),toggle('Лучи света','rays'),toggle('Неоновый ореол','edge'));return d})()),
  field('Рамка',chips('frame',[['none','Нет'],['thin','Тонкая линия'],['double','Двойная'],['dots','Пунктир'],['ring','Золотое кольцо'],['glass','Градиент'],['candy','Леденец'],['pine','Хвоя'],['stars','Звёзды'],['snowring','Снежинки'],['glitter','Блёстки'],['lights','Огоньки']])),
  range('Виньетка','vig',0,100),range('Зерно (плёнка)','grain',0,100));
 function loadFont(){const F=FONTS.find(f=>f.id===S.font);if(!document.fonts)return;document.fonts.load(`${F.st} ${F.w} 60px "${F.f}"`,'Сс2027Mia').then(()=>{dirty=true}).catch(()=>{})}
