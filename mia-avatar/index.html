@@ -110,7 +110,6 @@ input[type=range]::-moz-range-thumb{width:38px;height:26px;border-radius:13px;ba
   <div class="cvwrap circle" id="wrap"><canvas id="cv" width="1080" height="1080"></canvas><div class="mask"></div></div>
   <div class="bar">
    <button class="btn on" id="bCircle" title="Показать, как обрежет Instagram">Круг</button>
-   <button class="btn" id="bSnow">Новый снег</button>
    <button class="btn main" id="bSave">Сохранить PNG</button>
   </div>
   <div class="minis">Так увидят: <canvas id="m1" width="110" height="110"></canvas><canvas id="m2" width="64" height="64"></canvas><canvas id="m3" width="36" height="36"></canvas></div>
@@ -451,7 +450,7 @@ function loadFont(){const F=FONTS.find(f=>f.id===S.font);if(!document.fonts)retu
 /* кнопки */
 const wrap=$('#wrap');
 $('#bCircle').onclick=e=>{const on=wrap.classList.toggle('circle');e.currentTarget.classList.toggle('on',on)};
-$('#bSnow').onclick=()=>{flakes=[];syncFlakes();SQ.forEach(q=>{q.x=80+Math.random()*920;q.y=80+Math.random()*920;q.ph=Math.random()*6.28});dirty=true};
+const _snow=()=>{flakes=[];syncFlakes();SQ.forEach(q=>{q.x=80+Math.random()*920;q.y=80+Math.random()*920;q.ph=Math.random()*6.28});dirty=true};
 const pick=a=>a[Math.floor(Math.random()*a.length)],ri=(a,b)=>Math.round(a+Math.random()*(b-a));
 const _rnd=()=>{const plate=pick(['none','none','disc','ring','ball']);const[s,y]=PLATE_DEF[plate];
  Object.assign(S,{pal:ri(0,PALS.length-1),bg:pick(BGS)[0],plate,logoSize:s,logoY:y,logoStyle:pick(['solid','solid','gradient','outline','neon']),glow:ri(20,80),snow:ri(25,90),snowSize:ri(35,75),bokeh:ri(0,60),sparkle:ri(10,80),garland:plate==='ball'?0:ri(0,1),leak:Math.random()<.3?1:0,frame:pick(['none','none','ring','lights','thin','double','dots','glass','candy','pine','stars','snowring','glitter']),vig:ri(15,60),grain:ri(8,35),hat:pick(['none','none','M','i']),hatCol:pick(['red','red','pal','gold']),hatStyle:pick(['classic','floppy','knit','elf','line','holly']),acc:plate==='none'?pick(['none','none','wreath','flake','star','antlers','halo','bow','cane','baubles','mistletoe']):'none'});
