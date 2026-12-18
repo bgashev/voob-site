@@ -72,8 +72,8 @@ input[type=text]:focus{box-shadow:0 0 0 3px color-mix(in srgb,var(--ac) 35%,tran
 }
 @media (max-width:820px) and (orientation:landscape){.cvwrap{width:min(100%,60dvh)}}
 
-.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
-.tabs .ind{position:absolute;top:2px;bottom:2px;left:2px;width:calc((100% - 4px)/5);border-radius:8px;background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.2),0 0 0 .5px rgba(0,0,0,.05);transform:translateX(calc(var(--i,0)*100%));transition:transform .5s cubic-bezier(.3,1.35,.5,1)}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.tabs .ind{position:absolute;top:2px;bottom:2px;left:2px;width:calc((100% - 4px)/4);border-radius:8px;background:var(--card);box-shadow:0 1px 3px rgba(0,0,0,.2),0 0 0 .5px rgba(0,0,0,.05);transform:translateX(calc(var(--i,0)*100%));transition:transform .5s cubic-bezier(.3,1.35,.5,1)}
 .tab{position:relative;z-index:1;background:transparent!important;box-shadow:none!important}
 .tab.on{font-weight:600}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:30px;background:transparent;margin:0;--p:50%}
@@ -187,7 +187,7 @@ const PRE_MIN=[
 ['Бордо',{pal:11,bg:'spot',logoStyle:'gradient',glow:25,snow:25,bokeh:0,sparkle:20,garland:0,frame:'thin',grain:16},'radial-gradient(#7a2236,#25070d)'],
 ['Хвоя и латунь',{pal:12,bg:'arc',acc:'wreath',logoSize:40,logoY:0,glow:10,snow:20,bokeh:0,sparkle:15,garland:0,vig:30},'radial-gradient(#1c5444,#07150f)'],
 ['Полночь',{pal:13,bg:'mesh',acc:'flake',glow:30,snow:35,bokeh:0,sparkle:25,garland:0},'linear-gradient(135deg,#27438a,#050a1a)'],
-['Шампань',{pal:14,bg:'solid',acc:'tree',text:'y27',font:'play',tsize:70,ty:90,logoY:-70,glow:0,snow:0,bokeh:0,sparkle:0,garland:0,vig:6,grain:12},'linear-gradient(#f6eddc,#d9c29b)'],
+['Шампань',{pal:14,bg:'solid',acc:'tree',logoY:-20,glow:0,snow:0,bokeh:0,sparkle:0,garland:0,vig:6,grain:12},'linear-gradient(#f6eddc,#d9c29b)'],
 ['Шапочка',{pal:9,bg:'solid',hat:'M',hatSize:110,glow:0,snow:30,bokeh:0,sparkle:0,garland:0,vig:25,grain:14},'linear-gradient(#323235,#0b0b0c)'],
 ['Золотая звезда',{pal:2,bg:'lines',acc:'star',logoStyle:'gradient',frame:'thin',glow:40,snow:15,bokeh:0,sparkle:30,garland:0},'linear-gradient(#2c2312,#000)'],
 ['Иней',{pal:13,bg:'lines',hat:'i',snow:30,bokeh:0,sparkle:15,garland:0,glow:20},'linear-gradient(#1c2f66,#050a1a)']
@@ -423,7 +423,7 @@ function preset(o){Object.assign(S,BASE,o);dirty=true;syncFlakes();loadFont();sy
 
 const panes={};
 const ind=el('span','ind');$('#tabs').append(ind);
-const TABS=[['style','Стиль'],['color','Цвет'],['logo','Логотип'],['fx','Эффекты'],['text','Текст']];
+const TABS=[['style','Стиль'],['color','Цвет'],['logo','Логотип'],['fx','Эффекты']];
 TABS.forEach(([id,n],i)=>{const t=el('button','tab'+(i?'':' on'),n);t.onclick=()=>{$('#tabs').style.setProperty('--i',i);document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');Object.values(panes).forEach(p=>p.classList.remove('on'));panes[id].classList.add('on')};$('#tabs').append(t);panes[id]=el('div','pane'+(i?'':' on'));$('#panes').append(panes[id])});
 
 {const mk=L=>{const g=el('div','grid3');L.forEach(([n,o,bgc])=>{const b=el('button','pre',`<i style="background:${bgc}"></i>${n}`);b.onclick=()=>preset(o);g.append(b)});return g};
@@ -442,10 +442,6 @@ panes.fx.append(
  field('Гирлянда и блик',(()=>{const d=el('div','group');d.append(toggle('Гирлянда','garland'),toggle('Световой блик','leak'));return d})()),
  field('Рамка',chips('frame',[['none','Нет'],['thin','Тонкая линия'],['double','Двойная'],['dots','Пунктир'],['ring','Золотое кольцо'],['glass','Градиент'],['candy','Леденец'],['pine','Хвоя'],['stars','Звёзды'],['snowring','Снежинки'],['glitter','Блёстки'],['lights','Огоньки']])),
  range('Виньетка','vig',0,100),range('Зерно (плёнка)','grain',0,100));
-{const ti=el('input');ti.type='text';ti.maxLength=28;ti.placeholder='Свой текст';ti.oninput=()=>set('custom',ti.value);syncs.push(()=>{if(document.activeElement!==ti)ti.value=S.custom;ti.style.display=S.text==='custom'?'':'none'});
- panes.text.append(field('Надпись',chips('text',[['none','Нет'],['y27','2027'],['ny','С Новым годом'],['custom','Свой текст']])),ti,
-  field('Шрифт',chips('font',FONTS.map(f=>[f.id,f.n]))),range('Размер','tsize',30,160,2),range('Положение по вертикали','ty',50,95,1,'%'))}
-
 function loadFont(){const F=FONTS.find(f=>f.id===S.font);if(!document.fonts)return;document.fonts.load(`${F.st} ${F.w} 60px "${F.f}"`,'Сс2027Mia').then(()=>{dirty=true}).catch(()=>{})}
 
 /* кнопки */
