@@ -76,9 +76,9 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
     <span class="tag">VOOB · Конфиденциальность</span>
     <h1>Политика конфиденциальности</h1>
     <p class="lead">Коротко и по-человечески: какие данные VOOB хранит, зачем, кому они видны и как всё это удалить.</p>
-    <p class="meta">Действует с 27 декабря 2026 · Версия 1.1</p>
+    <p class="meta">Действует с 1 января 2027 · Версия 1.2</p>
     <div class="sum">
-      <div><b>Только нужное</b><span>Данные нужны, чтобы работали тренировки, друзья. Никакой рекламы и аналитики.</span></div>
+      <div><b>Только нужное</b><span>Данные нужны, чтобы работали тренировки, привычки, игры и друзья. Рекламы и сторонней аналитики нет.</span></div>
       <div><b>Не продаём</b><span>Ничьи данные не продаются и не передаются рекламным сетям.</span></div>
       <div><b>Удаляется</b><span>Аккаунт можно удалить в настройках или написать нам на почту.</span></div>
     </div>
@@ -94,24 +94,30 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
       <h2><i>02</i>Какие данные мы получаем</h2>
       <div class="tbl"><table>
         <tr><th>Данные</th><th>Откуда и зачем</th></tr>
-        <tr><td>Telegram ID, имя, @username</td><td>Передаются Telegram при входе. Нужны, чтобы создать и узнавать твой аккаунт.</td></tr>
-        <tr><td>Тренировки, вес, цели, настройки</td><td>Ты вводишь их сам. Нужны для статистики, уровней, достижений и синхронизации между устройствами.</td></tr>
-        <tr><td>Аватар и оформление профиля</td><td>Только то, что ты сам загрузил или выбрал: аватар, рамка, фон, значок, @имя профиля.</td></tr>
-        <tr><td>Друзья, запросы, подарки</td><td>Связи между аккаунтами, отправленные подарки и «взбодрить». Нужны для социальной части.</td></tr>
-        <tr><td>Обращения</td><td>Текст идей и жалоб, которые ты отправляешь через приложение.</td></tr>
-        <tr><td>Прежние платежи</td><td>Оплата шла через Telegram Stars. Мы храним только факт оплаты и тариф. Данных карт мы не получаем.</td></tr>
-        <tr><td>Google-аккаунт (по желанию)</td><td>Если ты привязал Google для входа в веб-версию, храним его идентификатор и e-mail. Из Google больше ничего не запрашивается.</td></tr>
-        <tr><td>Технические данные</td><td>Время последнего визита и тип входа (приложение, веб, программа), чтобы работали сессии и защита аккаунта.</td></tr>
+        <tr><td>Telegram ID, имя, @username, фото профиля</td><td>Передаются Telegram. Нужны, чтобы создать и узнавать твой аккаунт. Фото берём через бота, когда его нужно показать в VOOB, и у себя не храним.</td></tr>
+        <tr><td>Имя в VOOB, пол, дата рождения, рост</td><td>Вводишь сам, по желанию. Нужны для расчётов.</td></tr>
+        <tr><td>Тренировки, планы, вес, цели, свои активности, настройки</td><td>Вводишь сам. Нужны для статистики, уровней, достижений и синхронизации между устройствами.</td></tr>
+        <tr><td>Вода, еда и калории</td><td>Вводишь сам или сканируешь штрихкод. Нужны для дневника. Продукты, добавленные в общую базу сканера, видны всем.</td></tr>
+        <tr><td>Привычки и споры</td><td>Названия, отметки, напоминания, условия и ставка спора.</td></tr>
+        <tr><td>Игры</td><td>Рекорды, число партий, приглашения и ходы в играх по сети.</td></tr>
+        <tr><td>Профиль</td><td>Рамка, фон, значок, @ник и ники в соцсетях, если ты их добавил.</td></tr>
+        <tr><td>Друзья и общение</td><td>Запросы и связи, подарки, лайки в ленте, приглашения друзей.</td></tr>
+        <tr><td>Обращения и опросы</td><td>Идеи, жалобы и ответы на опросы команды VOOB.</td></tr>
+        <tr><td>Вход в веб-версию (по желанию)</td><td>Пароль храним только в виде хеша. Если привязал Google, храним его идентификатор и e-mail.</td></tr>
+        <tr><td>Прежние платежи</td><td>Если ты платил раньше (через Telegram Stars), храним факт оплаты и тариф. Данных карт мы не получаем.</td></tr>
+        <tr><td>Донат на сайте (по желанию)</td><td>Перевод идёт через твой банк, вне VOOB. Мы видим только то, что банк показывает получателю.</td></tr>
+        <tr><td>Технические данные</td><td>Дата регистрации, время и число визитов, тип входа (приложение или веб), отметка «сейчас в VOOB».</td></tr>
       </table></div>
-      <p>Мы не просим доступ к геолокации, контактам, камере и микрофону и не ведём аналитику поведения.</p>
+      <p><b>Камера</b> нужна только сканеру штрихкодов и только с твоего разрешения: код читается на устройстве, видео никуда не отправляется и не сохраняется.</p>
+      <p>Мы не просим доступ к геолокации, контактам и микрофону.</p>
     </section>
 
     <section>
       <h2><i>03</i>Зачем мы используем данные</h2>
       <ul>
         <li>показывать твою статистику и синхронизировать её между устройствами;</li>
-        <li>работа друзей, ленты, подарков;</li>
-        <li>отправлять служебные сообщения в чат с ботом (подтверждения, коды, статус подписки);</li>
+        <li>работа друзей, ленты, подарков, споров, игр по сети и рейтингов;</li>
+        <li>писать тебе в чате с ботом, если ты это разрешил или начал разговор: коды, напоминания, приглашения, новости VOOB;</li>
         <li>отвечать на обращения и чинить ошибки;</li>
         <li>защищать сервис от злоупотреблений.</li>
       </ul>
@@ -119,20 +125,24 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
 
     <section>
       <h2><i>04</i>Кто видит твои данные</h2>
-      <p><b>Друзья</b> видят твой профиль и ленту в рамках твоих настроек приватности. Можно закрыть профиль и скрыть свои новости из ленты друзей. Пользователи, которые не в друзьях, видят только публичную часть профиля, если он открыт.</p>
-      <p><b>Остальные пользователи</b> не видят твои тренировки, вес и цели.</p>
+      <p><b>Друзья</b> видят твой профиль: тренировки и статистику, достижения, ленту, подарки, список друзей, рекорды в играх и то, что ты сейчас в VOOB. Можно скрыть свои новости из ленты или закрыть профиль: тогда подробности тренировок и список друзей скрыты, видны имя, уровень, сводка, подарки и число друзей.</p>
+      <p><b>Любой пользователь VOOB</b> по твоей ссылке или @нику видит имя, фото, рамку, уровень, подарки, число друзей и соцсети, а если профиль открыт, ещё и общие итоги. Имя и уровень видны и в списке друзей у твоих друзей.</p>
+      <p><b>Привычки</b> в споре видит только второй участник, и только те, что участвуют в споре. Вес, еду, воду, дату рождения и рост другие пользователи не видят.</p>
       <p><b>Оператор</b> имеет доступ к данным в объёме, нужном для работы и поддержки сервиса.</p>
     </section>
 
     <section>
       <h2><i>05</i>Кому мы передаём данные</h2>
-      <p>Только сервисам, без которых VOOB не работает. Данные нужны им для оказания услуги, мы ничего не продаём и не отдаём рекламным сетям.</p>
+      <p>Только сервисам, без которых VOOB или отдельная функция не работает. Мы ничего не продаём и не отдаём рекламным сетям.</p>
       <div class="tbl"><table>
         <tr><th>Сервис</th><th>Для чего</th></tr>
-        <tr><td>Telegram</td><td>Вход, бот, оплата Stars</td></tr>
+        <tr><td>Telegram</td><td>Вход, бот, фото профиля, прежние платежи Stars</td></tr>
         <tr><td>Supabase</td><td>Хранение данных и серверная часть</td></tr>
         <tr><td>GitHub Pages</td><td>Хостинг сайта и веб-приложения</td></tr>
         <tr><td>Google</td><td>Вход через Google, только если ты его привязал</td></tr>
+        <tr><td>Open Food Facts, UPCitemdb</td><td>Штрихкод или название продукта, когда ты ищешь еду</td></tr>
+        <tr><td>Google Fonts, jsDelivr</td><td>Шрифты и код сканера; видят IP-адрес, как любой сайт</td></tr>
+        <tr><td>Instagram, TikTok, YouTube, Telegram</td><td>Проверяем твой ник по открытой странице, когда ты добавляешь соцсеть</td></tr>
       </table></div>
       <div class="note"><b>Серверы за пределами Казахстана.</b> Данные хранятся на серверах Supabase в регионе Юго-Восточная Азия (Сингапур). Пользуясь VOOB, ты соглашаешься на такую обработку.</div>
       <p>Данные могут быть раскрыты государственным органам, если это прямо требует закон.</p>
@@ -140,13 +150,13 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
 
     <section>
       <h2><i>06</i>Как долго мы храним данные</h2>
-      <p>Пока существует твой аккаунт. Когда ты запрашиваешь удаление, аккаунт ставится на удаление с коротким периодом ожидания: за это время можно передумать и вернуть его. После этого данные удаляются безвозвратно. Резервные копии хранятся ограниченное время и затем перезаписываются.</p>
+      <p>Пока существует твой аккаунт. Когда ты запрашиваешь удаление, аккаунт сразу отключается, а через 7 дней данные удаляются безвозвратно: до этого можно передумать. Записи о прежних оплатах могут храниться дольше, если этого требует закон. Резервные копии хранятся ограниченное время и затем перезаписываются.</p>
     </section>
 
     <section>
       <h2><i>07</i>Твои права</h2>
       <ul>
-        <li>узнать, какие данные о тебе хранятся, и получить их копию;</li>
+        <li>узнать, какие данные о тебе хранятся, и получить их копию (в настройках есть «Копия данных»);</li>
         <li>исправить неточные данные (большую часть можно поправить прямо в приложении);</li>
         <li>удалить аккаунт: Настройки → «Аккаунт» в приложении или письмом на почту;</li>
         <li>отозвать согласие на обработку данных и отвязать Google;</li>
@@ -167,7 +177,7 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
 
     <section>
       <h2><i>10</i>Защита данных</h2>
-      <p>Соединения шифруются (HTTPS), вход подтверждается через Telegram, доступ к базе данных ограничен. Но ни один сервис не может гарантировать абсолютную безопасность, поэтому храни аккаунты Telegram и Google под защитой.</p>
+      <p>Соединения шифруются (HTTPS), вход подтверждается через Telegram, Google или пароль, доступ к базе данных ограничен. Но ни один сервис не может гарантировать абсолютную безопасность, поэтому храни аккаунты Telegram и Google под защитой.</p>
     </section>
 
     <section>
@@ -181,9 +191,9 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
     <span class="tag">VOOB · Құпиялылық</span>
     <h1>Құпиялылық саясаты</h1>
     <p class="lead">Қысқа әрі түсінікті: VOOB қандай деректерді сақтайды, не үшін, оларды кім көре алады және оларды қалай жоюға болады.</p>
-    <p class="meta">2026 жылғы 27 желтоқсаннан бастап күшінде · 1.1 нұсқа</p>
+    <p class="meta">2027 жылғы 1 қаңтардан бастап күшінде · 1.2 нұсқа</p>
     <div class="sum">
-      <div><b>Тек қажеттісі</b><span>Деректер жаттығулар, достар жұмыс істеуі үшін ғана қажет. Жарнама да, аналитика да жоқ.</span></div>
+      <div><b>Тек қажеттісі</b><span>Деректер жаттығулар, әдеттер, ойындар мен достар жұмыс істеуі үшін қажет. Жарнама да, бөгде аналитика да жоқ.</span></div>
       <div><b>Сатпаймыз</b><span>Ешкімнің деректері сатылмайды және жарнама желілеріне берілмейді.</span></div>
       <div><b>Жойылады</b><span>Аккаунтты баптаулардан өшіруге немесе бізге поштаға жазуға болады.</span></div>
     </div>
@@ -198,54 +208,64 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
       <h2><i>02</i>Біз қандай деректерді аламыз</h2>
       <div class="tbl"><table>
         <tr><th>Деректер</th><th>Қайдан және не үшін</th></tr>
-        <tr><td>Telegram ID, аты, @username</td><td>Кіру кезінде Telegram береді. Аккаунтты құру және тану үшін қажет.</td></tr>
-        <tr><td>Жаттығулар, салмақ, мақсаттар, баптаулар</td><td>Өзің енгізесің. Статистика, деңгейлер, жетістіктер және құрылғылар арасында синхрондау үшін қажет.</td></tr>
-        <tr><td>Аватар және профиль безендіру</td><td>Тек өзің жүктеген немесе таңдағаныңыз: аватар, жиек, фон, белгі, профиль @аты.</td></tr>
-        <tr><td>Достар, сұраныстар, сыйлықтар</td><td>Аккаунттар арасындағы байланыстар, жіберілген сыйлықтар және «жігерлендіру». Әлеуметтік бөлік үшін қажет.</td></tr>
-        <tr><td>Өтініштер</td><td>Қолданба арқылы жіберген идеялар мен шағымдар мәтіні.</td></tr>
-        <tr><td>Бұрынғы төлемдер</td><td>Төлем Telegram Stars арқылы өтті. Біз тек төлем фактісі мен тарифті сақтаймыз. Карта деректерін алмаймыз.</td></tr>
-        <tr><td>Google аккаунты (қалауыңызша)</td><td>Веб-нұсқаға кіру үшін Google-ды байласаң, оның идентификаторы мен e-mail сақталады. Google-дан басқа ештеңе сұралмайды.</td></tr>
-        <tr><td>Техникалық деректер</td><td>Соңғы кіру уақыты және кіру түрі (қолданба, веб, бағдарлама) — сессиялар мен аккаунт қорғанысы жұмыс істеуі үшін.</td></tr>
+        <tr><td>Telegram ID, аты, @username, профиль фотосы</td><td>Telegram береді. Аккаунтты құру және тану үшін қажет. Фотоны VOOB-та көрсету керек болғанда бот арқылы аламыз, өзімізде сақтамаймыз.</td></tr>
+        <tr><td>VOOB-тағы аты, жынысы, туған күні, бойы</td><td>Қалауыңша өзің енгізесің. Есептеулер үшін қажет.</td></tr>
+        <tr><td>Жаттығулар, жоспарлар, салмақ, мақсаттар, өз белсенділіктерің, баптаулар</td><td>Өзің енгізесің. Статистика, деңгейлер, жетістіктер және құрылғылар арасында синхрондау үшін.</td></tr>
+        <tr><td>Су, тамақ және калория</td><td>Өзің енгізесің немесе штрихкодты сканерлейсің. Күнделік үшін. Сканердің ортақ базасына қосылған өнімдер бәріне көрінеді.</td></tr>
+        <tr><td>Әдеттер мен бәстер</td><td>Атаулар, белгілер, еске салулар, бәс шарттары мен тігілгені.</td></tr>
+        <tr><td>Ойындар</td><td>Рекордтар, партия саны, желідегі ойынға шақырулар мен жүрістер.</td></tr>
+        <tr><td>Профиль</td><td>Жиек, фон, белгі, @ник және қосқан болсаң әлеуметтік желідегі никтер.</td></tr>
+        <tr><td>Достар мен қарым-қатынас</td><td>Сұраныстар мен байланыстар, сыйлықтар, лентадағы лайктар, дос шақырулар.</td></tr>
+        <tr><td>Өтініштер мен сауалнамалар</td><td>Идеялар, шағымдар және VOOB командасының сауалнамаларына жауаптар.</td></tr>
+        <tr><td>Веб-нұсқаға кіру (қалауыңша)</td><td>Құпиясөзді тек хеш түрінде сақтаймыз. Google байласаң, оның идентификаторы мен e-mail сақталады.</td></tr>
+        <tr><td>Бұрынғы төлемдер</td><td>Бұрын төлеген болсаң (Telegram Stars арқылы), төлем фактісі мен тарифті сақтаймыз. Карта деректерін алмаймыз.</td></tr>
+        <tr><td>Сайттағы донат (қалауыңша)</td><td>Аударым VOOB-тан тыс, өз банкің арқылы өтеді. Біз банк алушыға көрсететін мәліметті ғана көреміз.</td></tr>
+        <tr><td>Техникалық деректер</td><td>Тіркелген күн, кіру уақыты мен саны, кіру түрі (қолданба не веб), «қазір VOOB-та» белгісі.</td></tr>
       </table></div>
-      <p>Біз геолокацияға, байланыстарға, камераға және микрофонға рұқсат сұрамаймыз және мінез-құлық аналитикасын жүргізбейміз.</p>
+      <p><b>Камера</b> тек штрихкод сканеріне және тек рұқсатыңмен қажет: код құрылғыда оқылады, бейне ешқайда жіберілмейді және сақталмайды.</p>
+      <p>Біз геолокацияға, байланыстарға және микрофонға рұқсат сұрамаймыз.</p>
     </section>
     <section>
       <h2><i>03</i>Деректерді не үшін қолданамыз</h2>
       <ul>
         <li>статистикаңды көрсету және құрылғылар арасында синхрондау;</li>
-        <li>достар, лента, сыйлықтар жұмысы;</li>
-        <li>бот чатына қызметтік хабарлар жіберу (растаулар, кодтар, жазылым күйі);</li>
+        <li>достар, лента, сыйлықтар, бәстер, желідегі ойындар мен рейтингтер жұмысы;</li>
+        <li>рұқсат берсең немесе әңгімені өзің бастасаң, бот чатына жазу: кодтар, еске салулар, шақырулар, VOOB жаңалықтары;</li>
         <li>өтініштерге жауап беру және қателерді түзету;</li>
         <li>сервисті теріс пайдаланудан қорғау.</li>
       </ul>
     </section>
     <section>
       <h2><i>04</i>Деректеріңді кім көреді</h2>
-      <p><b>Достар</b> профиліңді және лентаңды құпиялылық баптауларыңа сәйкес көреді. Профильді жабуға және жаңалықтарыңды достар лентасынан жасыруға болады. Дос емес пайдаланушылар профиль ашық болса, оның тек жария бөлігін көреді.</p>
-      <p><b>Басқа пайдаланушылар</b> жаттығуларыңды, салмағыңды және мақсаттарыңды көрмейді.</p>
+      <p><b>Достар</b> профиліңді көреді: жаттығулар мен статистика, жетістіктер, лента, сыйлықтар, достар тізімі, ойын рекордтары және қазір VOOB-та екенің. Жаңалықтарыңды лентадан жасыруға немесе профильді жабуға болады: сонда жаттығу мәліметтері мен достар тізімі жасырылады, ал аты, деңгейі, жиынтығы, сыйлықтар мен достар саны көрінеді.</p>
+      <p><b>VOOB-тың кез келген пайдаланушысы</b> сілтемең немесе @нигің арқылы атыңды, фотоңды, жиекті, деңгейді, сыйлықтарды, достар санын және әлеуметтік желілерді көреді, ал профиль ашық болса, жалпы қорытындыны да. Атың мен деңгейің достарыңның достар тізімінде де көрінеді.</p>
+      <p><b>Бәстегі әдеттерді</b> тек екінші қатысушы көреді, әрі тек бәске қатысатындарын. Салмақты, тамақты, суды, туған күнді және бойды басқа пайдаланушылар көрмейді.</p>
       <p><b>Оператор</b> сервис жұмысы мен қолдауға қажет көлемде деректерге қол жеткізе алады.</p>
     </section>
     <section>
       <h2><i>05</i>Деректерді кімге береміз</h2>
-      <p>Тек онсыз VOOB жұмыс істемейтін сервистерге. Деректер оларға қызмет көрсету үшін ғана қажет; біз ештеңе сатпаймыз және жарнама желілеріне бермейміз.</p>
+      <p>Тек онсыз VOOB немесе жеке функция жұмыс істемейтін сервистерге. Біз ештеңе сатпаймыз және жарнама желілеріне бермейміз.</p>
       <div class="tbl"><table>
         <tr><th>Сервис</th><th>Не үшін</th></tr>
-        <tr><td>Telegram</td><td>Кіру, бот, Stars төлемі</td></tr>
+        <tr><td>Telegram</td><td>Кіру, бот, профиль фотосы, бұрынғы Stars төлемдері</td></tr>
         <tr><td>Supabase</td><td>Деректерді сақтау және серверлік бөлік</td></tr>
         <tr><td>GitHub Pages</td><td>Сайт пен веб-қолданбаны хостинг</td></tr>
         <tr><td>Google</td><td>Google арқылы кіру, тек байлаған жағдайда</td></tr>
+        <tr><td>Open Food Facts, UPCitemdb</td><td>Тамақ іздегенде штрихкод немесе өнім атауы</td></tr>
+        <tr><td>Google Fonts, jsDelivr</td><td>Қаріптер мен сканер коды; кез келген сайт сияқты IP-мекенжайды көреді</td></tr>
+        <tr><td>Instagram, TikTok, YouTube, Telegram</td><td>Әлеуметтік желі қосқанда никіңді ашық беттен тексереміз</td></tr>
       </table></div>
       <div class="note"><b>Қазақстаннан тыс серверлер.</b> Деректер Supabase серверлерінде Оңтүстік-Шығыс Азия аймағында (Сингапур) сақталады. VOOB-ты пайдалана отырып, осындай өңдеуге келісім бересің.</div>
       <p>Заң тікелей талап еткен жағдайда деректер мемлекеттік органдарға ашылуы мүмкін.</p>
     </section>
     <section>
       <h2><i>06</i>Деректерді қанша уақыт сақтаймыз</h2>
-      <p>Аккаунтың бар болғанша. Жоюды сұраған кезде аккаунт қысқа күту кезеңімен жоюға қойылады: осы уақытта ойыңды өзгертіп, оны қайтаруға болады. Одан кейін деректер қайтарусыз жойылады. Резервтік көшірмелер шектеулі уақыт сақталады, содан кейін қайта жазылады.</p>
+      <p>Аккаунтың бар болғанша. Жоюды сұрағанда аккаунт бірден өшіріледі, ал 7 күннен кейін деректер қайтарусыз жойылады: оған дейін ойыңды өзгертуге болады. Заң талап етсе, бұрынғы төлемдер туралы жазбалар ұзағырақ сақталуы мүмкін. Резервтік көшірмелер шектеулі уақыт сақталады, содан кейін қайта жазылады.</p>
     </section>
     <section>
       <h2><i>07</i>Құқықтарың</h2>
       <ul>
-        <li>сен туралы қандай деректер сақталғанын білу және көшірмесін алу;</li>
+        <li>сен туралы қандай деректер сақталғанын білу және көшірмесін алу (баптауларда «Деректер көшірмесі» бар);</li>
         <li>дәл емес деректерді түзету (көбін қолданбаның өзінде түзетуге болады);</li>
         <li>аккаунтты жою: қолданбада Баптаулар → «Аккаунт» немесе поштаға хат;</li>
         <li>деректерді өңдеуге келісімді қайтарып алу және Google-ды ажырату;</li>
@@ -263,7 +283,7 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
     </section>
     <section>
       <h2><i>10</i>Деректерді қорғау</h2>
-      <p>Байланыстар шифрланады (HTTPS), кіру Telegram арқылы расталады, дерекқорға қолжетім шектелген. Алайда ешбір сервис абсолютті қауіпсіздікке кепілдік бере алмайды, сондықтан Telegram және Google аккаунттарыңды қорғап ұста.</p>
+      <p>Байланыстар шифрланады (HTTPS), кіру Telegram, Google немесе құпиясөз арқылы расталады, дерекқорға қолжетім шектелген. Алайда ешбір сервис абсолютті қауіпсіздікке кепілдік бере алмайды, сондықтан Telegram және Google аккаунттарыңды қорғап ұста.</p>
     </section>
     <section>
       <h2><i>11</i>Саясаттың өзгеруі</h2>
@@ -276,9 +296,9 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
     <span class="tag">VOOB · Privacy</span>
     <h1>Privacy Policy</h1>
     <p class="lead">Short and plain: what data VOOB stores, why, who can see it, and how to delete it.</p>
-    <p class="meta">In effect since 27 December 2026 · Version 1.1</p>
+    <p class="meta">In effect since 1 January 2027 · Version 1.2</p>
     <div class="sum">
-      <div><b>Only what's needed</b><span>Data is used only to make workouts, friends work. No ads, no analytics.</span></div>
+      <div><b>Only what's needed</b><span>Data is used to make workouts, habits, games and friends work. No ads, no third-party analytics.</span></div>
       <div><b>We don't sell</b><span>Nobody's data is sold or passed to advertising networks.</span></div>
       <div><b>Deletable</b><span>Delete your account in settings or just email us.</span></div>
     </div>
@@ -293,54 +313,64 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
       <h2><i>02</i>What data we receive</h2>
       <div class="tbl"><table>
         <tr><th>Data</th><th>Where it comes from and why</th></tr>
-        <tr><td>Telegram ID, name, @username</td><td>Provided by Telegram when you sign in. Needed to create and recognize your account.</td></tr>
-        <tr><td>Workouts, weight, goals, settings</td><td>Entered by you. Needed for statistics, levels, achievements and syncing between devices.</td></tr>
-        <tr><td>Avatar and profile look</td><td>Only what you uploaded or chose yourself: avatar, frame, background, badge, profile @name.</td></tr>
-        <tr><td>Friends, requests, gifts</td><td>Connections between accounts, gifts sent and “cheer-ups”. Needed for the social part.</td></tr>
-        <tr><td>Feedback</td><td>The text of ideas and complaints you send through the app.</td></tr>
-        <tr><td>Earlier payments</td><td>Payment went through Telegram Stars. We only store the fact of payment and the plan. We never receive card details.</td></tr>
-        <tr><td>Google account (optional)</td><td>If you link Google to sign in to the web version, we store its identifier and e-mail. Nothing else is requested from Google.</td></tr>
-        <tr><td>Technical data</td><td>Last visit time and sign-in type (app, web, desktop program) so that sessions and account protection work.</td></tr>
+        <tr><td>Telegram ID, name, @username, profile photo</td><td>Provided by Telegram. Needed to create and recognize your account. We fetch the photo through the bot when VOOB needs to show it and do not store it.</td></tr>
+        <tr><td>Your name in VOOB, sex, date of birth, height</td><td>Entered by you, optional. Needed for calculations.</td></tr>
+        <tr><td>Workouts, plans, weight, goals, custom activities, settings</td><td>Entered by you. Needed for statistics, levels, achievements and syncing between devices.</td></tr>
+        <tr><td>Water, food and calories</td><td>Entered by you or scanned from a barcode, for your diary. Products added to the shared scanner database are visible to everyone.</td></tr>
+        <tr><td>Habits and duels</td><td>Names, check-ins, reminders, duel terms and stake.</td></tr>
+        <tr><td>Games</td><td>High scores, number of plays, invites and moves in online games.</td></tr>
+        <tr><td>Profile</td><td>Frame, background, badge, @name and your social handles if you add them.</td></tr>
+        <tr><td>Friends and social</td><td>Requests and connections, gifts, feed likes, friend invitations.</td></tr>
+        <tr><td>Feedback and polls</td><td>Ideas, complaints and answers to polls from the VOOB team.</td></tr>
+        <tr><td>Web sign-in (optional)</td><td>We store your password only as a hash. If you link Google, we store its identifier and e-mail.</td></tr>
+        <tr><td>Earlier payments</td><td>If you paid before (through Telegram Stars), we store the fact of payment and the plan. We never receive card details.</td></tr>
+        <tr><td>Donation on the website (optional)</td><td>The transfer goes through your bank, outside VOOB. We see only what the bank shows the recipient.</td></tr>
+        <tr><td>Technical data</td><td>Sign-up date, time and number of visits, sign-in type (app or web), the “in VOOB now” mark.</td></tr>
       </table></div>
-      <p>We do not request access to location, contacts, camera or microphone, and we do not run behavioral analytics.</p>
+      <p><b>Camera</b> is used only by the barcode scanner and only with your permission: the code is read on your device, and no video is sent or saved.</p>
+      <p>We do not request access to location, contacts or microphone.</p>
     </section>
     <section>
       <h2><i>03</i>Why we use your data</h2>
       <ul>
         <li>show your statistics and sync them between devices;</li>
-        <li>run friends, the feed and gifts;</li>
-        <li>send service messages in the bot chat (confirmations, codes, subscription status);</li>
+        <li>run friends, the feed, gifts, duels, online games and leaderboards;</li>
+        <li>message you in the bot chat if you allowed it or started the chat: codes, reminders, invites, VOOB news;</li>
         <li>answer feedback and fix bugs;</li>
         <li>protect the service from abuse.</li>
       </ul>
     </section>
     <section>
       <h2><i>04</i>Who can see your data</h2>
-      <p><b>Friends</b> see your profile and feed according to your privacy settings. You can make your profile private and hide your news from friends' feeds. People who are not your friends see only the public part of your profile, if it is open.</p>
-      <p><b>Other users</b> do not see your workouts, weight or goals.</p>
-      <p><b>The operator</b> has access to data to the extent needed to run and support the service.</p>
+      <p><b>Friends</b> see your profile: workouts and statistics, achievements, feed, gifts, friend list, game scores and that you are in VOOB now. You can hide your news from the feed or make your profile private: then workout details and your friend list are hidden, while your name, level, summary, gifts and friend count stay visible.</p>
+      <p><b>Any VOOB user</b> with your link or @name sees your name, photo, frame, level, gifts, friend count and social handles, plus overall totals if your profile is open. Your name and level also appear in your friends' friend lists.</p>
+      <p><b>Habits</b> in a duel are visible only to the other participant, and only the ones in that duel. Other users do not see your weight, food, water, date of birth or height.</p>
+      <p>The <b>operator</b> has access to data to the extent needed to run and support the service.</p>
     </section>
     <section>
       <h2><i>05</i>Who we share data with</h2>
-      <p>Only to services without which VOOB cannot work. They need the data solely to provide their service; we sell nothing and share nothing with advertising networks.</p>
+      <p>Only to services without which VOOB or a particular feature cannot work. We sell nothing and share nothing with advertising networks.</p>
       <div class="tbl"><table>
         <tr><th>Service</th><th>Purpose</th></tr>
-        <tr><td>Telegram</td><td>Sign-in, bot, Stars payments</td></tr>
+        <tr><td>Telegram</td><td>Sign-in, bot, profile photo, earlier Stars payments</td></tr>
         <tr><td>Supabase</td><td>Data storage and server side</td></tr>
         <tr><td>GitHub Pages</td><td>Hosting of the website and web app</td></tr>
         <tr><td>Google</td><td>Sign-in with Google, only if you linked it</td></tr>
+        <tr><td>Open Food Facts, UPCitemdb</td><td>Barcode or product name when you look up food</td></tr>
+        <tr><td>Google Fonts, jsDelivr</td><td>Fonts and scanner code; they see your IP address like any website</td></tr>
+        <tr><td>Instagram, TikTok, YouTube, Telegram</td><td>We check your handle on its public page when you add a social network</td></tr>
       </table></div>
       <div class="note"><b>Servers outside Kazakhstan.</b> Data is stored on Supabase servers in the Southeast Asia region (Singapore). By using VOOB you agree to this processing.</div>
       <p>Data may be disclosed to government authorities where the law expressly requires it.</p>
     </section>
     <section>
       <h2><i>06</i>How long we keep data</h2>
-      <p>For as long as your account exists. When you request deletion, the account is scheduled for removal with a short waiting period during which you can change your mind and restore it. After that, data is deleted permanently. Backups are kept for a limited time and then overwritten.</p>
+      <p>For as long as your account exists. When you request deletion, the account is switched off at once and the data is permanently deleted after 7 days; until then you can change your mind. Records of earlier payments may be kept longer if the law requires it. Backups are kept for a limited time and then overwritten.</p>
     </section>
     <section>
       <h2><i>07</i>Your rights</h2>
       <ul>
-        <li>find out what data is stored about you and get a copy;</li>
+        <li>find out what data is stored about you and get a copy (settings have “Data backup”);</li>
         <li>correct inaccurate data (most of it can be edited right in the app);</li>
         <li>delete your account: Settings → “Account” in the app, or by email;</li>
         <li>withdraw your consent to data processing and unlink Google;</li>
@@ -358,7 +388,7 @@ footer a{font-weight:600;text-decoration:none;background:var(--g);-webkit-backgr
     </section>
     <section>
       <h2><i>10</i>Data protection</h2>
-      <p>Connections are encrypted (HTTPS), sign-in is confirmed through Telegram, and access to the database is restricted. Still, no service can guarantee absolute security, so keep your Telegram and Google accounts well protected.</p>
+      <p>Connections are encrypted (HTTPS), sign-in is confirmed through Telegram, Google or a password, and access to the database is restricted. Still, no service can guarantee absolute security, so keep your Telegram and Google accounts well protected.</p>
     </section>
     <section>
       <h2><i>11</i>Changes to this policy</h2>
